@@ -47,7 +47,8 @@ export const uploadResume = multer({
       callback(error);
       return;
     }
-
+    //null if dor no errors 
+    //true is for accepting files
     callback(null, true);
   },
 }).single('resume');
